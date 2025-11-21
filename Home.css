@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+.bullets{
+  padding:20px;
+  list-style-type: none;
+  display:flex;
+  justify-content: space-around;
+  background-color: aliceblue;
+ 
+  
+  
+  
+}
+
+.choice{
+    color: black;
+    cursor: pointer;
+}
+section{
+    display: none;
+}
+#press{
+    background-color:blueviolet;
+    color:black;
+    width: 60px;
+    border-radius: 10%;
+    margin: 15px;
+   
+}
+input{
+    outline: 2px solid black;
+}
+.done {
+    background-color: green;
+    color: white;
+}
+
+.not-done {
+    background-color: red;
+    color: white;
+}
+

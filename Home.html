@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Hom.css">
+</head>
+<body>
+    <nav>
+        <div class="header">
+            <ul class="bullets">
+                <li class="choice" id="Home">Home</li>
+                <li class="choice" id="Tasks">Tasks</li>
+                <li class="choice" id="Settings">Settings</li>
+            </ul>
+        </div>
+    </nav>
+
+
+
+
+    <section id="home-section">
+    <img src="welcome.jpeg">
+    <p>Manage your tasks easily and stay organized every day.</p>
+
+    <button id="press">get started</button>
+    
+</section>
+
+<section id="tasks-section">
+   
+    <h1>Tasks</h1>
+
+    <input type="text" id="taskInput" placeholder="Enter a task">
+    <button id="addTaskBtn">Add</button>
+
+    <ul id="taskList"></ul>
+
+</section>
+
+
+
+<section id="settings-section">
+    
+    <h1>Settings</h1>
+
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <input type="email" id="emailInput" placeholder="Enter your email">
+    <button id="saveSettings">Save</button>
+
+    <div id="profileCard" style="margin-top:20px; padding:15px; border:1px solid black;">
+        <h3 id="displayName">Name: Not Set</h3>
+        <h3 id="displayEmail">Email: Not Set</h3>
+        <h3 id="displayTasks">Completed Tasks: 0</h3>
+    </div>
+
+</section>
+
+    <script src="hom.js"></script>
+</body>
+</html>
